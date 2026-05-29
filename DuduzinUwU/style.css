@@ -1,0 +1,22 @@
+* {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    align-items: center;
+}
+
+body {
+    display: flex;
+    flex-wrap: wrap;
+    background-image: url(./white-crumpled-paper-texture-background-design-space-white-tone_1258-78696.png);
+    background-size: cover;
+}
+
+#imglamp {
+    width: 900px;
+    height: 1000px;
+}
+
+#butao {
+    align-items: center;
+    width: 300px ;
+    height: 100px;
+}
